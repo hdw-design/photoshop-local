@@ -1,0 +1,24 @@
+# Allowlist reviewed source files. Publish built ZIPs as release assets.
+/*
+!/.gitattributes
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/INSTALL.md
+!/LICENSE
+!/install.ps1
+
+!/photoshop-local/
+/photoshop-local/*
+!/photoshop-local/SKILL.md
+
+!/photoshop-local/scripts/
+/photoshop-local/scripts/*
+!/photoshop-local/scripts/run.ps1
+!/photoshop-local/scripts/smoke.jsx
+!/photoshop-local/scripts/template.jsx
+!/photoshop-local/examples/
+/photoshop-local/examples/*
+!/photoshop-local/examples/01-erase-rect-watermark.jsx
+!/photoshop-local/examples/02-erase-letters-keep-line.jsx
+!/ROADMAP.md
